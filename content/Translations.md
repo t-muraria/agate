@@ -2,4 +2,4 @@ This page contains translations of articles or other written work in other langu
 - [[“Foreclosure-Erasure” of Claims-Making by the Everyday Life as Taken for Granted - Discourse Analysis about “Fictosexual” as Sexuality that does not Conform to “Sexual Orientation”.pdf]] - Last updated May 01, 2026.
 - *I reincarnated as a stepping stone (♂), but I won't give up on transitioning!* original by 不破ふわる - Original at https://kakuyomu.jp/works/16817330668626245437.
 	- [[First Passage — Awakening the Star-Reader]] - Last updated Dec 31, 2026. ([[First Passage — Awakening the Star-Reader.epub|EPUB]]) ([[First Passage — Awakening the Star-Reader.pdf|PDF]])
-	- [[Second Passage — The Girl Born Under a Pale-Blue Star]] - Last updated Dec 31, 2026. ([[Second Passage — The Girl Born Under a Pale-Blue Star.epub||EPUB]]) ([[Second Passage — The Girl Born Under a Pale-Blue Star.pdf|PDF]])
+	- [[Second Passage — The Girl Born Under a Pale-Blue Star]] - Last updated Dec 31, 2026. ([[Second Passage — The Girl Born Under a Pale-Blue Star.epub|EPUB]]) ([[Second Passage — The Girl Born Under a Pale-Blue Star.pdf|PDF]])
