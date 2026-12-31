@@ -2472,7 +2472,7 @@ No.
 
 It starts with one day, and then before you know it we've procrastinated things off for forever and we're stuck with the same Mysterious Beautiful Girl attire we've always been in. People will say "She's in her usual outfit again; just how many copies does she own of that, I wonder..." and of course that's unacceptable! I am a Mysterious Beautiful Girl, in real life! A soul dwells in upkeeping these small details! A small amount of consideration is inextricably linked with becoming a large Mysterious Beautiful Girl some day!
 
-« Ah, sorry. Our connection dropped for a second. Did you say something! »
+« Ah, sorry. Our connection dropped for a second. Did you say something? »
 
 You!!!
 
