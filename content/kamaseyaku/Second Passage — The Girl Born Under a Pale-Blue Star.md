@@ -1974,7 +1974,7 @@ Using a phrase like that despite actually skipping the introduction results in a
 
 From there, the overflowing love and desire to be like me will shift their course, creating a Beautiful Girl Cadet Corps. A lovely plan.
 
-"—Haven't we?"
+"—Hasn't it?"
 
 And then use my finisher, a completely unecessary turnaround. I'll let my head fall oblique from that pose, a head tilt that shows *this girl isn't ordinary*! The kōhai-kun will be frightened of me, but somehow, also find me irresistible, falling into my Mysterious attractor field.
 
