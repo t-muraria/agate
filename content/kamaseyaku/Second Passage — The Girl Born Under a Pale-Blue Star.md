@@ -6207,7 +6207,7 @@ With Star-Reader Staff-kun helping, I've safely obtained all the data I need to 
 
 Now I just need to join back up with the others.
 
-\
+<br>
 
 And I've reached the place I first had Mizuhi-senpai and Toa-chan go ahead. I think. Rokuhara-san went so wild, it's a little hard to tell between all the rubble.
 
@@ -6519,7 +6519,7 @@ And I recognize those silhouettes, just a moment after they appear.
 
 Gatō Touraku, and Futaba Mihaya. Those two, the strongest combat assets in Mikage Academy's entire student lineup, have shown up like they're here to help out a friend.
 
-\\
+<br>
 
 Why though???
 
@@ -6875,7 +6875,7 @@ Conducting negotiations with Mikage Academy!
 
 Let us!
 
-\
+<br>
 
 Arriving at the gate, I realize something.
 
@@ -7912,7 +7912,7 @@ The Professor had the makings of that exact sort of hero.
 
 —In that world, at least.
 
-\
+<br>
 
 "Okay, okay, cut it there. *That's enough.*"
 
