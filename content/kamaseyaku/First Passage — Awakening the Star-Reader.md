@@ -360,7 +360,7 @@ Incidentally, "Sakuraniwa Rakka" is a character that appears in *Mirror-Edge Lut
 
 "Well, not like it affects me~"
 
-By now, a week had passed since I'd come to Fectom. As soon as I got confirmation of acceptance, I left my former apartment and beelined it straight to Fectom's Autonomous Region—though, while its title is in line with the other academys, Fectom doesn't have a small city attached to it, just the small dormitories within its grounds. Two stories, 16 total rooms, each originally intended for 2 students to share each...but I of course am the sole resident of mine. Apparently, there are 20 such dormitories, and most of them are even emptier than the one I'm staying in.
+By now, a week had passed since I'd come to Fectom. As soon as I got confirmation of acceptance, I left my former apartment and beelined it straight to Fectom's territory—though, while its title is in line with the other academys, Fectom doesn't have a small city attached to it, just the small dormitories within its grounds. Two stories, 16 total rooms, each originally intended for 2 students to share each...but I of course am the sole resident of mine. Apparently, there are 20 such dormitories, and most of them are even emptier than the one I'm staying in.
 
 Forget "low student count", this is basically abandoned!
 
@@ -382,7 +382,7 @@ There's no places around the campus open for work, so I need to go all the way t
 
 "Ah, Mizuhi-senpai. Good morning."
 
-She called out to me right as I was reaching the exit of the autonomous region. Red ponytail, loves sparring, but also rather caring for her juniors. She'd helped me clean the place up when I was moving in.
+She'd called out to me right as I was reaching the exit out of this territory. Red ponytail, loves sparring, but also rather caring for her juniors. She'd helped me clean the place up when I was moving in.
 
 "I always catch you heading to the center for work, but what say we head in together and get you signed up for rescue operations? As a Narō, you've gotta have at least some good skills on you by now, right?"
 
@@ -404,13 +404,13 @@ If I am to be honest here, I don't think I can actually do any fighting. Narō K
 
 "Let's both do our best!"
 
-With those words, Mizuhi-senpai steps through the Gate out of Fectom's autonomous region. Her and her red ponytail vanish into the giant mechanical contraption, and I follow right after.
+With those words, Mizuhi-senpai steps through the gate out of Fectom's territory. Her and her red ponytail vanish into the giant mechanical contraption, and I follow right after.
 
 In an instant, the run-down academy buildings surrounding me are replaced by a clusters of different building stretching out in front of me.
 
 "...It really is sick, every time."
 
-I look up at the Gate that I just passed through. These things connect the central part of Hinotsuchi with the various Dungeons. Each academy's autonomous region is also within one of these Dungeons, allowing for the vast areas available to them, sometimes approaching the size of a small country. This floating island in the Pacific is just the visible tip of that iceberg, and serves as a hub for tourism and exchanges between academys. My part-time job, a small convenience store, is located out here.
+I look up at the gate that I just passed through. These things connect the central part of Hinotsuchi with the various Dungeons. Each academy's territory is also within one or more of these Dungeons, allowing for the vast areas available to them, sometimes approaching the size of a small country. This floating island in the Pacific is just the visible tip of that iceberg, and serves as a hub for tourism and exchanges between academys. My part-time job, a small convenience store, is located out here.
 
 "Once again, today, I'll do my best working the till!"
 
@@ -426,7 +426,7 @@ At 9 in the evening, I clocked out of my third part-time. I'm pretty worn out, b
 
 Immediately after entering Fectom Comprehensive Academy, I had made a particular purchase. It was slated to cost over a hundred thousand yen, but, I was in no mind to hesitate over things like that.
 
-I cheerfully strolled back through the Gate to the academy. Earlier I said it looked run-down, but on my way back in, has a bit of a sparkle to it... Your mental state really does affect how you see the world, huh?
+I cheerfully strolled back through the gate to the academy. Earlier I said it looked run-down, but on my way back in, has a bit of a sparkle to it... Your mental state really does affect how you see the world, huh?
 
 "I'm back...and that seems to be it."
 
@@ -1825,7 +1825,7 @@ One of those students being Narō Kei, and the other...
 
 "*That thing* being the Enforcer over there!? N, Not possible. I could land a hit for sure, but there's no way I can do anything to take him down!"
 
-Toa-chan lifts her face away from the scope on her personal weapon—a field gun[^21]—and shakes her head rapidly in denial.
+Toa-chan lifts her face away from the scope on her personal weapon—a heavy artillery[^21]—and shakes her head rapidly in denial.
 
 "That would indeed be the problem..."
 
@@ -2051,7 +2051,7 @@ It isn't something as ridiculous as falling in love. This is a far baser and far
 
 [^20]:  This is a play on words with Miroku's family name, Aohoshi, which uses 蒼 instead of 青.
 
-[^21]: Listed as 重砲, or the "heavy artillery" classification. Of the options, this is either a howitzer-type or a field-gun-type of artillery, or perhaps a more sci-fi weapon like a large rocket launcher. From descriptions here, it seems to be shoulder-mounted, so going with field gun.
+[^21]: Listed as 重砲, or the "heavy artillery" classification. According to illustrations in the LN adaptation, which I am taking as authorial intent of the weapon design, Toa literally has an entire artillery platform, belt-fed, several times her own size, as her weapon.
 
 
 
@@ -2480,7 +2480,7 @@ She is earnest about her thoughts.
 
 "Because Miroku is the student council president, she has no reason to spend so much time away from the school, and Toa is pretty timid. That, and her weapon is not particularly suited for rescues."
 
-As she describes Toa-chan, her weapon appears in my mind. It's a rather ridiculously sized field gun, double her own height. The image of her walking in with that under one arm to save someone is...certainly not quite correct.
+As she describes Toa-chan, her weapon appears in my mind. It's a rather ridiculously sized artillery, double her own height. The image of her walking in with that in one hand to save someone is...certainly not quite correct.
 
 "I'm really glad you ended up coming to our school."
 
@@ -5301,7 +5301,7 @@ It really does seem like an absurdly easy dungeon to clear. And dungeons like th
 
 The rain hasn't stopped falling once, either, and I'm a bit tired of how dismal it is here.
 
-Toa-chan raises her field gun to point at the snake, and breathes deeply.
+Toa-chan raises her artillery to point at the snake, and breathes deeply.
 
 "—Mechanism 1, free. Raising output to level 'Artemis'."
 
@@ -7756,7 +7756,7 @@ And Miroku-senpai is still bleeding out.
 
 I spin up my mental processes, accelerating my thoughts.
 
-With my knowledge of the story, I'm already aware that there are ways to revive someone from near-death or even death itself. Of those, the strongest is a technique privy to the DemonGear—the ability named "Shiyaku".[^43] This technique can revive someone even shortly after death.
+With my knowledge of the story, I'm already aware that there are ways to revive someone from near-death or even death itself. Of those, the strongest is a technique privy to the DemonGear—the ability belonging to the one named Shiyaku—which can revive someone even shortly after death.
 
 Besides that, there's also the restorative nanomachines that the Zirnias Research Institute[^44] makes use of. They adjusted it for medical use and made a dungeon that heals just by being in it.
 
@@ -7960,7 +7960,7 @@ Tearing the plot to shreds is a taboo, but allow me this today. For I, am a beau
 
 ■
 
-At that time, but in a hideout separate from Kisō Academy's autonomous ward.
+At that time, but in a hideout separate from Kisō Academy's territory.
 
 "—Ah."
 
@@ -7996,8 +7996,6 @@ Eina's remaining rationality frantically assembles the words. The fact that she 
 
 "—Our, our eldest sister, has awoken."
 
-[^43]: "シヤク". Possible kanji renditions of those sounds are 試薬 (Reagent) and 試訳 (Tentative translation). From every other name in this series, it is incredibly likely that it is at least the latter, and most likely that it is *both*. Thus, a transliteration is I think most fitting.
-
 [^44]: "ジルニアス学術院". I heavily suspect that this is a fusion of the wasei-eigo for "genius" and a reference to the pokemon Xerneas.
 
 ## 35. A beautiful girl will arrive in time to prevent any sort of tragedy.
@@ -8024,7 +8022,7 @@ She remembered her loss.
 
 The determination of one girl is a trifling thing, laughed her memories of defeat at her in mockery.
 
-« I lost, to the Professor...and then... »
+« I lost, to the professor...and then... »
 
 With the encouragement from that mysterious girl, Rinka had returned to the facility. She had found her determination to kill, even if only trading her life.
 
@@ -8034,7 +8032,7 @@ Yet neither of those outcomes had come to pass. Her professor had already consid
 
 Even just making a slight movement, the tendrils destroyed their surroundings again. Yet she had no effort to spare on that right now.
 
-« If the Professor wasn't lying to me, then those three should be heading for me... There they are. »
+« If the professor wasn't lying to me, then those three should be heading for me... There they are. »
 
 Rinka pivoted the monstrous eye and quickly caught sight of Touraku and Mihaya. So much smaller than herself at this moment, and holding their respective weapons as they stared back at her.
 
@@ -8068,9 +8066,9 @@ Mihaya made a comment as she pierced through more of the shadows.
 
 "It's hard to say for sure. The only thing below it is the underground facility, which"
 
-"We definitely should have gone back afterward and killed that one they called 'Professor'. It seemed like he knew where Rinka was, too."
+"We definitely should have gone back afterward and killed that one they called 'professor'. It seemed like he knew where Rinka was, too."
 
-The Professor was a middle-aged man they had run into previously. He was within the upper echelons of Twilit Silver, quite shady, and had run away mocking them. Being able to successfully escape from a DemonGear contractor spoke to just how much he was actually capable of.
+That professor was a middle-aged man they had run into previously. He was within the upper echelons of Twilit Silver, quite shady, and had run away mocking them. Being able to successfully escape from a DemonGear contractor spoke to just how much he was actually capable of.
 
 "Rinka, please be safe...!"
 
